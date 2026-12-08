@@ -41,7 +41,7 @@ API 주소는 http://localhost:8080/api, Gradio UI 주소는 http://localhost:80
 
 H200·RTX PRO 6000의 bf16과 RTX PRO 6000·DGX Spark의 fp8 모두 1280×640, 24fps, 5.17초 영상을 만들었고, 소리와 프롬프트 따르기 주장도 사람 판정을 통과했습니다.
 
-| 기기 | 상태 | 설정 | RTF | 최대 메모리 (MiB) |
+| 기기 | 상태 | 설정 | RTF | 최대 메모리(MiB) |
 | :---: | --- | --- | --- | --- |
 | DGX Spark | 측정 | fp8 | 373 | 83447 (VRAM) |
 | RTX PRO 6000 | 측정 | fp8 | 77.2 | 83964 (VRAM) |
@@ -75,7 +75,7 @@ model-compose 0.4.122 버전으로 측정했습니다. 통계는 95% 구간을 �
 
 H200, RTX PRO 6000, DGX Spark 기기에서 측정했습니다. RTF는 처리에 걸린 시간을 오디오나 영상 길이로 나눈 값이라 낮을수록 빠릅니다. 각 칸은 측정한 호출의 중앙값이며 다른 GPU 작업 중에 한 호출은 빼고 계산합니다.
 
-| 설정 | 기기 | RTF | 호출당 초 | 최대 메모리 (MiB) | duration_sec | fps | height | pixels | width |
+| 설정 | 기기 | RTF | 호출당 초 | 최대 메모리(MiB) | duration_sec | fps | height | pixels | width |
 | :---: | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | bf16 | H200 | 75.4 | 390 | 137368 (VRAM) | 5.17 | 24 | 640 | 819200 | 1280 |
 | bf16 | RTX PRO 6000 | 85.3 | 441 | 80060 (VRAM) | 5.17 | 24 | 640 | 819200 | 1280 |
